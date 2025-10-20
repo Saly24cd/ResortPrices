@@ -1,0 +1,14 @@
+C:\Users\2QL5CB4 User\OneDrive - Texas A&M University - Central Texas\C# Web and Windows 2025\Programs\ResortPrices\ResortPrices\obj\Debug\net8.0\ResortPrices.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2QL5CB4 User\OneDrive - Texas A&M University - Central Texas\C# Web and Windows 2025\Programs\ResortPrices\ResortPrices\obj\Debug\net8.0\ResortPrices.AssemblyInfoInputs.cache
+C:\Users\2QL5CB4 User\OneDrive - Texas A&M University - Central Texas\C# Web and Windows 2025\Programs\ResortPrices\ResortPrices\obj\Debug\net8.0\ResortPrices.AssemblyInfo.cs
+C:\Users\2QL5CB4 User\OneDrive - Texas A&M University - Central Texas\C# Web and Windows 2025\Programs\ResortPrices\ResortPrices\obj\Debug\net8.0\ResortPrices.csproj.CoreCompileInputs.cache
+C:\Users\2QL5CB4 User\OneDrive - Texas A&M University - Central Texas\C# Web and Windows 2025\Programs\ResortPrices\ResortPrices\bin\Debug\net8.0\ResortPrices.exe
+C:\Users\2QL5CB4 User\OneDrive - Texas A&M University - Central Texas\C# Web and Windows 2025\Programs\ResortPrices\ResortPrices\bin\Debug\net8.0\ResortPrices.deps.json
+C:\Users\2QL5CB4 User\OneDrive - Texas A&M University - Central Texas\C# Web and Windows 2025\Programs\ResortPrices\ResortPrices\bin\Debug\net8.0\ResortPrices.runtimeconfig.json
+C:\Users\2QL5CB4 User\OneDrive - Texas A&M University - Central Texas\C# Web and Windows 2025\Programs\ResortPrices\ResortPrices\bin\Debug\net8.0\ResortPrices.dll
+C:\Users\2QL5CB4 User\OneDrive - Texas A&M University - Central Texas\C# Web and Windows 2025\Programs\ResortPrices\ResortPrices\bin\Debug\net8.0\ResortPrices.pdb
+C:\Users\2QL5CB4 User\OneDrive - Texas A&M University - Central Texas\C# Web and Windows 2025\Programs\ResortPrices\ResortPrices\obj\Debug\net8.0\ResortPrices.dll
+C:\Users\2QL5CB4 User\OneDrive - Texas A&M University - Central Texas\C# Web and Windows 2025\Programs\ResortPrices\ResortPrices\obj\Debug\net8.0\refint\ResortPrices.dll
+C:\Users\2QL5CB4 User\OneDrive - Texas A&M University - Central Texas\C# Web and Windows 2025\Programs\ResortPrices\ResortPrices\obj\Debug\net8.0\ResortPrices.pdb
+C:\Users\2QL5CB4 User\OneDrive - Texas A&M University - Central Texas\C# Web and Windows 2025\Programs\ResortPrices\ResortPrices\obj\Debug\net8.0\ResortPrices.genruntimeconfig.cache
+C:\Users\2QL5CB4 User\OneDrive - Texas A&M University - Central Texas\C# Web and Windows 2025\Programs\ResortPrices\ResortPrices\obj\Debug\net8.0\ref\ResortPrices.dll
